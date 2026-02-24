@@ -1,0 +1,51 @@
+{
+    "name": "vstbook",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "@aws-sdk/client-s3": "^3.991.0",
+        "@aws-sdk/lib-storage": "^3.991.0",
+        "@google/generative-ai": "^0.24.1",
+        "@gradio/client": "^2.0.4",
+        "@muing/auth": "*",
+        "@muing/ui": "*",
+        "@sentry/nextjs": "^10.39.0",
+        "@supabase/ssr": "^0.8.0",
+        "@supabase/supabase-js": "^2.97.0",
+        "@tonejs/midi": "^2.0.28",
+        "@types/three": "^0.182.0",
+        "@upstash/redis": "^1.36.2",
+        "bullmq": "^5.69.3",
+        "dotenv": "^17.3.1",
+        "gsap": "^3.14.2",
+        "ioredis": "^5.9.3",
+        "jszip": "^3.10.1",
+        "lucide-react": "^0.575.0",
+        "next": "16.1.6",
+        "p-limit": "^7.3.0",
+        "react": "19.2.3",
+        "react-dom": "19.2.3",
+        "sonner": "^2.0.7",
+        "swr": "^2.4.0",
+        "three": "^0.182.0",
+        "tone": "^15.1.22",
+        "wavesurfer.js": "^7.12.1",
+        "zustand": "^5.0.11"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "16.1.6",
+        "tailwindcss": "^4",
+        "typescript": "^5"
+    }
+}
